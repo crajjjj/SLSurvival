@@ -3,7 +3,7 @@ Scriptname SLS_Main extends ReferenceAlias
 ; EVENTS =================================================================================================================
 
 Event OnInit()
-	Version = 0.809
+	Version = 0.810
 	Util.Api.SetVersion(Version)
 	UiExtensionsCheck()
 	bSexLabPP = _SLS_IntSlpp.GetIsInstalled()
@@ -910,6 +910,10 @@ Function VersionCheck()
 
 	If Version < 0.809
 		UpdateVersion(0.809)
+	EndIf
+
+	If Version < 0.810
+		UpdateVersion(0.810)
 	EndIf
 EndFunction
 

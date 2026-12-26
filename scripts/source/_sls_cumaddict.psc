@@ -315,7 +315,7 @@ EndFunction
 Float Function GetMaxHunger()
 	Int AddictLevel = GetAddictionState()
 	Int AddictLevelAdjusted = AddictLevel - 1
-	If AddictLevelAdjusted == -1
+	If AddictLevelAdjusted == -1 || !Menu.CumAddictBeastLevels ; LoadNewHungerThresholds() only scales the hunger states by level with this on, so the cap must too
 		AddictLevelAdjusted = 0
 	EndIf
 	If Menu.CumAddictClampHunger
